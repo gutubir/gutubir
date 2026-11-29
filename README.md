@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:10B981&height=190&section=header&text=Rafael%20Gutubir&fontSize=46&fontColor=E8F1F5&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack&descSize=18&descAlignY=58" alt="Rafael Gutubir - Desenvolvedor Full Stack" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:10B981&height=190&section=header&text=Rafael%20Gutubir&fontSize=46&fontColor=E8F1F5&fontAlignY=36&desc=Desenvolvedor%20Back-end%20%C2%B7%20Java%20e%20Spring&descSize=18&descAlignY=58" alt="Rafael Gutubir - Desenvolvedor Back-end, Java e Spring" />
 </p>
 
 <p align="center">
@@ -21,19 +21,21 @@
 
 ### 👨‍💻 Sobre mim
 
-Comecei como **full stack** para entender o ciclo completo de uma aplicação, mas meu foco é o **back-end**. Estou construindo meu portfólio e aprendendo na prática.
+Estudo **Ciência da Computação na Unisul** (2024–2027) e trabalho no **suporte helpdesk da Deltacom**, reproduzindo erros do sistema e documentando para o time de desenvolvimento e QA. Meu foco é **back-end com Java e Spring Boot**, e é para lá que estou migrando: construo projetos que resolvem problemas reais, meus e de clientes.
 
 ```java
 public class RafaelGutubir {
 
-    String cargo         = "Desenvolvedor Full Stack";
-    String foco          = "Back-end";
+    String foco       = "Back-end · Java · Spring Boot";
+    String formacao   = "Ciência da Computação · Unisul (2024–2027)";
+    String hoje       = "Suporte helpdesk · ponte entre usuários e o time de dev";
+    String local      = "Palhoça, SC · remoto ou Grande Florianópolis";
 
-    String[] backEndEDados = {"Java", "Spring", "Python", "FastAPI", "Flask", "Node.js", "PostgreSQL", "MySQL"};
-    String[] infraEDevOps  = {"Git", "GitHub", "GitHub Actions", "Docker"};
-    String[] frontEnd      = {"HTML", "CSS", "JavaScript", "React", "Tailwind CSS"};
+    String[] backEnd  = {"Java", "Spring Boot", "REST", "PostgreSQL", "SQL", "Python", "FastAPI"};
+    String[] frontEnd = {"React", "TypeScript", "Vite", "JavaScript", "HTML", "CSS"};
+    String[] infra    = {"Git", "GitHub", "Docker"};
 
-    String agora         = "Banco de dados, Spring Boot e APIs REST";
+    String estudando  = "Banco de dados, Spring Boot e APIs REST";
 }
 ```
 
@@ -44,19 +46,19 @@ public class RafaelGutubir {
 **Back-end e dados**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,flask,nodejs,postgres,mysql&theme=dark" alt="Java, Spring, Python, FastAPI, Flask, Node.js, PostgreSQL, MySQL" />
-</p>
-
-**Infra e DevOps**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker&theme=dark" alt="Git, GitHub, GitHub Actions, Docker" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,py,fastapi&theme=dark" alt="Java, Spring, PostgreSQL, MySQL, Python, FastAPI" />
 </p>
 
 **Front-end**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark" alt="HTML, CSS, JavaScript, React, Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=react,ts,vite,js,html,css,tailwind&theme=dark" alt="React, TypeScript, Vite, JavaScript, HTML, CSS, Tailwind CSS" />
+</p>
+
+**Ferramentas**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" alt="Git, GitHub, Docker" />
 </p>
 
 ---
@@ -65,25 +67,25 @@ public class RafaelGutubir {
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| 🏋️ **Academia RGC Training (front-end)**<br>[Repo](https://github.com/gutubir/rgc_frontend) | Site da academia com chat integrado à API do chatbot de atendimento. | HTML · CSS · JavaScript |
-| 🤖 **Chatbot da Academia RGC (API)**<br>[Repo](https://github.com/fabrodiego/api_academia_rgc_chatbot) | Backend do chatbot de atendimento da academia, do qual contribuo. | Java · Spring |
-| 🎙️ **Helpdesk Recorder**<br>[Repo](https://github.com/gutubir/helpdesk-recorder) | Grava e transcreve ligações, com envio do áudio compactado para uma API. | Python · FastAPI · ffmpeg |
-| 📦 **Gestão de Estoque (A3)**<br>[Repo](https://github.com/LucasRobertodaRosa/A3-GESTAO-DE-ESTOQUE) | Sistema de estoque com login, controle de entradas e saídas e relatórios. | Python · Flask · bcrypt |
+| 🎯 **Radar de Vagas**<br>[Repo](https://github.com/gutubir/radar-vagas) | Busca vagas de dev júnior em vários sites (Gupy, Remotar, InHire, GitHub), classifica pelo meu perfil, estima salário e gera currículo em PDF adaptado a cada vaga. | Java 17 · Spring Boot · React · TypeScript · SQLite · API do Claude |
+| 📦 **Controle de Estoque**<br>[Back-end](https://github.com/gutubir/Estoque-BackEnd) · [Front-end](https://github.com/gutubir/Estoque-FrontEnd) | API REST de estoque com regras de negócio e relatórios físicos e financeiros, consumida por uma interface React. | Java · JDBC · PostgreSQL · Docker · React · Vite |
+| 🏋️ **Academia RGC Training**<br>[Repo](https://github.com/gutubir/rgc_frontend) | Site para cliente, feito em equipe, com chatbot que consome a API Spring Boot (tratamento de erros, novas tentativas e histórico). | JavaScript · HTML · CSS · Spring Boot |
+| 🏗️ **Site JG Empreiteira**<br>[Site no ar](https://jgempreiteira.com.br) | Site institucional para cliente, publicado e em uso. | HTML · CSS · JavaScript |
+| 🎙️ **Helpdesk Recorder**<br>*(em andamento)* | App Windows que grava atendimentos e envia para uma API que transcreve o áudio. | Python · FastAPI |
 
 ---
 
-### ☁️ Arquitetura: Gestão de Estoque
+### ☁️ Arquitetura: Radar de Vagas
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'background': '#07090d', 'primaryColor': '#0D1218', 'primaryTextColor': '#E8F1F5', 'primaryBorderColor': '#34D399', 'lineColor': '#34D399', 'secondaryColor': '#131a22', 'tertiaryColor': '#131a22'}}}%%
 flowchart LR
-    A([Usuário]) --> B[Front-end Flask]
-    B --> C{Login com bcrypt}
-    C --> D[Produtos]
-    C --> E[Entradas e saídas]
-    D --> F[(Banco de dados)]
-    E --> F
-    F --> G[Relatórios de estoque]
+    A[Gupy · Remotar · InHire · GitHub] --> B[Coleta diária<br>Spring Boot]
+    B --> C{Classifica pelo<br>meu perfil}
+    C --> D[(SQLite)]
+    D --> E[Painel React + TypeScript]
+    E --> F[API do Claude]
+    F --> G[Currículo em PDF<br>e respostas da vaga]
 ```
 
 ---
