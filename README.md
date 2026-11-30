@@ -21,7 +21,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Estudo **Ciência da Computação na Unisul** (2024–2027) e trabalho no **suporte helpdesk da Deltacom**, reproduzindo erros do sistema e documentando para o time de desenvolvimento e QA. Meu foco é **back-end com Java e Spring Boot**, e é para lá que estou migrando: construo projetos que resolvem problemas reais, meus e de clientes.
+Estudo **Ciência da Computação na Unisul** (2024–2027) e trabalho no **suporte helpdesk da Deltacon**, reproduzindo erros do sistema e documentando para o time de desenvolvimento e QA. Meu foco é **back-end com Java e Spring Boot**, e é para lá que estou migrando: construo projetos que resolvem problemas reais, meus e de clientes.
 
 ```java
 public class RafaelGutubir {
