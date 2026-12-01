@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/gutubir">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=34D399&center=true&vCenter=true&width=620&lines=Estudante+de+tecnologia+em+evolu%C3%A7%C3%A3o;Construindo+meu+portf%C3%B3lio+linha+por+linha;Errando+r%C3%A1pido%2C+aprendendo+mais+r%C3%A1pido;Documentando+cada+aprendizado" alt="Estudante de tecnologia em evolução, construindo meu portfólio linha por linha" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=34D399&center=true&vCenter=true&width=620&lines=Back-end+com+Java+e+Spring+Boot;APIs+REST+%2B+PostgreSQL+%2B+SQL;Projetos+reais%2C+do+banco+ao+front;Aberto+a+vagas+de+dev+j%C3%BAnior" alt="Back-end com Java e Spring Boot · APIs REST, PostgreSQL e SQL · Aberto a vagas de dev júnior" />
   </a>
 </p>
 
@@ -21,18 +21,20 @@
 
 ### 👨‍💻 Sobre mim
 
-Estudo **Ciência da Computação na Unisul** (2024–2027) e trabalho no **suporte helpdesk da Deltacon**, reproduzindo erros do sistema e documentando para o time de desenvolvimento e QA. Meu foco é **back-end com Java e Spring Boot**, e é para lá que estou migrando: construo projetos que resolvem problemas reais, meus e de clientes.
+Estudo **Ciência da Computação na Unisul** (2024–2027) e trabalho no **suporte técnico da Deltacon**, investigando erros do sistema ERP com consultas SQL e encaminhando bugs e melhorias para o QA e o time de desenvolvimento. Meu foco é **back-end com Java e Spring Boot**, e é para lá que estou migrando: construo projetos que resolvem problemas reais, meus e de clientes.
 
 ```java
 public class RafaelGutubir {
 
     String foco       = "Back-end · Java · Spring Boot";
     String formacao   = "Ciência da Computação · Unisul (2024–2027)";
-    String hoje       = "Suporte helpdesk · ponte entre usuários e o time de dev";
+    String hoje       = "Suporte técnico · ERP, SQL e ponte com o time de dev";
     String local      = "Palhoça, SC · remoto ou Grande Florianópolis";
 
-    String[] backEnd  = {"Java", "Spring Boot", "REST", "PostgreSQL", "SQL", "Python", "FastAPI"};
-    String[] frontEnd = {"React", "TypeScript", "Vite", "JavaScript", "HTML", "CSS"};
+    String[] backEnd  = {"Java", "Spring Boot", "REST", "PostgreSQL",
+                         "SQL", "SQLite", "Python", "FastAPI"};
+    String[] frontEnd = {"React", "TypeScript", "Vite",
+                         "JavaScript", "HTML", "CSS"};
     String[] infra    = {"Git", "GitHub", "Docker"};
 
     String estudando  = "Banco de dados, Spring Boot e APIs REST";
@@ -67,9 +69,10 @@ public class RafaelGutubir {
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| 🎯 **Radar de Vagas**<br>[Repo](https://github.com/gutubir/radar-vagas) | Busca vagas de dev júnior em vários sites (Gupy, Remotar, InHire, GitHub), classifica pelo meu perfil, estima salário e gera currículo em PDF adaptado a cada vaga. | Java 17 · Spring Boot · React · TypeScript · SQLite · API do Claude |
+| 🎯 **Radar de Vagas**<br>[Repo](https://github.com/gutubir/radar-vagas) | Reúne vagas de dev júnior de várias fontes (Gupy, Remotar, InHire, GitHub, JSearch), filtra as compatíveis com meu perfil e usa IA para destacar no currículo as experiências mais relevantes para cada vaga, gerando o PDF. | Java 17 · Spring Boot · React · TypeScript · SQLite · Jsoup · API do Claude |
+| 🤖 **Chatbot Academia RGC Training**<br>[Back-end](https://github.com/fabrodiego/api_academia_rgc_chatbot) · [Front-end](https://github.com/gutubir/rgc_frontend)<br>*(em equipe, para cliente)* | Chatbot de atendimento com PLN próprio: classifica a intenção da mensagem com TF-IDF e similaridade de cosseno e encaminha para atendimento humano quando não tem certeza. Fiz o site com o chat e contribuí no back-end. | Java · Spring Boot · PostgreSQL · JavaScript |
 | 📦 **Controle de Estoque**<br>[Back-end](https://github.com/gutubir/Estoque-BackEnd) · [Front-end](https://github.com/gutubir/Estoque-FrontEnd) | API REST de estoque com regras de negócio e relatórios físicos e financeiros, consumida por uma interface React. | Java · JDBC · PostgreSQL · Docker · React · Vite |
-| 🏋️ **Academia RGC Training**<br>[Repo](https://github.com/gutubir/rgc_frontend) | Site para cliente, feito em equipe, com chatbot que consome a API Spring Boot (tratamento de erros, novas tentativas e histórico). | JavaScript · HTML · CSS · Spring Boot |
+| 🗃️ **Gestão de Estoque (A3)**<br>[Repo](https://github.com/LucasRobertodaRosa/A3-GESTAO-DE-ESTOQUE)<br>*(acadêmico, equipe de 5)* | Sistema web com produtos, fornecedores, movimentações, relatórios, permissões e auditoria, com testes automatizados. Fui responsável pelo módulo de produtos e categorias. | Python · SQLite |
 | 🏗️ **Site JG Empreiteira**<br>[Site no ar](https://jgempreiteira.com.br) | Site institucional para cliente, publicado e em uso. | HTML · CSS · JavaScript |
 | 🎙️ **Helpdesk Recorder**<br>*(em andamento)* | App Windows que grava atendimentos e envia para uma API que transcreve o áudio. | Python · FastAPI |
 
